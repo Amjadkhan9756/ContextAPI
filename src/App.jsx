@@ -1,11 +1,11 @@
-
+import UserContextProvider from "./context/UserContextProvider"
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
-    <h1>This is the app page </h1>
-   
+      <UserContextProvider>
+        <h1>Welcome to the App</h1>
+      </UserContextProvider>
     </>
   )
 }

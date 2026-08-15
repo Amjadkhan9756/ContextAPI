@@ -1,41 +1,35 @@
 
-import React, { useState } from "react";
-import UserContext from "../context/UserContext";
 
+import UserContextProvider from "./context/UserContextProvider"
 
-function Login() {
-    const [username, setUsername] = useState("");
-    const [password, setPassword] = useState("");
+import react,{useState,useEffect} from "react"
 
+function Login(){
+    const [username,setUsername] = useState("");
+    const [password,setPassword] = useState("");
 
-
-    const { setUser } = useContext(UserContext);
-
-    const handleSubmit = (e) => {
-        e.preventDefault(); 
-        setUser({ username, password });
-        
+    const handleSubmit = (e)=>{
+        e.preventDefault();
     }
-
     return (
         <>
-            <h1>Login</h1>
+        <input type ="text"
+        placeholder="Username"
+        value={username}
+        onChange={(e)=>setUsername(e.target.value)}
+        />
+        <input type="password"
+        placeholder="Password"
 
-            <input
-                value={username}
-            onChange={(e) => setUsername(e.target.value)}
+        value={password}
+        onChange={(e)=>setPassword(e.target.value)}
+        />
+        <button onClick={handleSubmit}>Login</button>
 
         
-        type="text" placeholder="Username" />
-
-            <input
-                value={password}
-            onChange={(e) => setPassword(e.target.value)}
-        
-        type="password" placeholder="Password" />
-            <button onClick={handleSubmit}>Login</button>
         </>
     )
 }
 
-export default Login;
+
+export default Login
