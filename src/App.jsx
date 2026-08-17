@@ -1,3 +1,5 @@
+import Login from "./component/Login"
+import Profile from "./component/Profile"
 import UserContextProvider from "./context/UserContextProvider"
 function App() {
 
@@ -5,6 +7,8 @@ function App() {
     <>
       <UserContextProvider>
         <h1>Welcome to the App</h1>
+        <Login/>
+        <Profile/>
       </UserContextProvider>
     </>
   )

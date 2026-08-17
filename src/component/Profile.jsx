@@ -1,19 +1,19 @@
-import UserContext from "../context/UserContext";
 import React, { useContext } from "react";
+import UserContext from "../context/UserContext.js";
 
-
-
-function Profile() {
-    const { user } = useContext(UserContext);
-    if (!user) {
+function Profile(){ 
+    const {user} = useContext(UserContext);
+    if(!user){
         return <div>Please log in to view your profile.</div>;
     }
-    return (
-        <>
-            <h1>Profile</h1>
-            <p>Welcome, {user.username}!</p>
-        </>
-    )
+    return (<>
+
+    <div>
+        {user.username && <h1>Welcome, {user.username}!</h1>}
+
+    </div>
+    
+    </>)
 }
 
 export default Profile;
