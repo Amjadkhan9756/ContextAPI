@@ -1,11 +1,11 @@
-import UserContext from "../context/UserContext"
+import UserContext from "../../contextAPI/UserContext"
 
-import React,{useState,useEffect,useContext} from "react"
+import {useState,useContext} from "react"
 
 function Login(){
     const [username,setUsername] = useState("");
     const [password,setPassword] = useState("");
-    const {user, setUser} = useContext(UserContext);
+    const {setUser} = useContext(UserContext);
 
 
     const handleSubmit = (e)=>{

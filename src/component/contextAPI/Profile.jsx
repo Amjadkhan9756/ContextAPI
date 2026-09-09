@@ -1,5 +1,5 @@
-import React, { useContext } from "react";
-import UserContext from "../context/UserContext.js";
+import { useContext } from "react";
+import UserContext from "../../contextAPI/UserContext.js";
 
 function Profile(){ 
     const {user} = useContext(UserContext);
